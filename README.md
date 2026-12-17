@@ -1309,3 +1309,7 @@ React • Node.js • Express • MongoDB • Redis • BullMQ • Redux Toolkit
 ### ⭐ Happy Coding ⭐
 
 </div>
+
+---
+
+Built by [Bhavya Dhanwani](https://www.bhavyadhanwani.dev).
